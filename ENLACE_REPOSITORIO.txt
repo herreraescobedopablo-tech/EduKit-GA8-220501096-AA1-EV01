@@ -1,0 +1,6 @@
+﻿Proyecto formativo: EduKit
+Aprendiz: Pablo Herrera
+Evidencia: GA8-220501096-AA1-EV01
+
+Repositorio GitHub:
+https://github.com/herreraescobedopablo-tech/EduKit-GA8-220501096-AA1-EV01
